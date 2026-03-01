@@ -1,0 +1,2 @@
+[console_scripts]
+tf-trace-parser = tf_trace_parser.cli:main

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tf-trace-parser"
+version = "0.1.0"
+description = "OpenTofu trace log parser and analyzer"
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+xml = ["xmltodict"]
+
+[project.scripts]
+tf-trace-parser = "tf_trace_parser.cli:main"

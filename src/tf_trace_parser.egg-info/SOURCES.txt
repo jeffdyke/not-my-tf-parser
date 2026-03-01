@@ -1,0 +1,11 @@
+pyproject.toml
+src/tf_trace_parser/__init__.py
+src/tf_trace_parser/cli.py
+src/tf_trace_parser/commands.py
+src/tf_trace_parser/core.py
+src/tf_trace_parser.egg-info/PKG-INFO
+src/tf_trace_parser.egg-info/SOURCES.txt
+src/tf_trace_parser.egg-info/dependency_links.txt
+src/tf_trace_parser.egg-info/entry_points.txt
+src/tf_trace_parser.egg-info/requires.txt
+src/tf_trace_parser.egg-info/top_level.txt
